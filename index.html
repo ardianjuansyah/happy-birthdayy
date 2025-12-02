@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selamat Ulang Tahun 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #ffb6c1, #ffc0cb, #ffd6e8);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Poppins', sans-serif;
+      overflow-y: auto;      /* ✅ FIX SCROLL */
+      overflow-x: hidden;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.25);
+      border-radius: 25px;
+      padding: 35px 30px;
+      max-width: 370px;
+      max-height: 85vh;      /* ✅ BIAR MOBILE AMAN */
+      overflow-y: auto;      /* ✅ SCROLL CARD */
+      text-align: center;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 20px 40px rgba(255, 105, 180, 0.3);
+      animation: fadeIn 2s ease;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 42px;
+      color: #ff3f8e;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-weight: 600;
+      color: #d63384;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 14.5px;
+      color: #6d214f;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .heart {
+      font-size: 28px;
+      color: #ff3f8e;
+      animation: beat 1.2s infinite;
+    }
+
+    .footer {
+      margin-top: 15px;
+      font-size: 13px;
+      color: #8e2c57;
+    }
+
+    .love {
+      position: fixed;
+      top: -10px;
+      font-size: 18px;
+      color: rgba(255, 105, 180, 0.8);
+      animation: fall linear infinite;
+      pointer-events: none;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9);}
+      to { opacity: 1; transform: scale(1);}
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+    }
+
+    @keyframes fall {
+      to { transform: translateY(105vh) rotate(360deg); }
+    }
+
+    /* Optional scroll cantik */
+    .card::-webkit-scrollbar {
+      width: 5px;
+    }
+
+    .card::-webkit-scrollbar-thumb {
+      background: #ff69b4;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>Happy Birthday</h1>
+    <h2>Cantiknya akuu 💖</h2>
+
+    <p>
+      sayang selamat ulang tahun ya , aku cuma mau bilang aku beneran seneng bangetttt bisa sama kamu sampe sekarang,
+      ga nyangka banget ya hehe makasih ya sayangku kamu selalu ada buat aku, aku seneng banget rasanya,
+      pas kamu ngambek pun aku bakal selalu senyum buat Kamu maap sayangku yaa yang kadang aku masih nyebelin
+      buat kamuu, kadang masih buat kamu nangis gara2 kelakuanku tapi dari semua itu aku sayanggg banget sama kamuu
+      di umur kamu yang baru ini aku cuma pengen kamu bahagia sayangg, semoga apa yang kamuu inginin terwujud ya
+      sayangg aamiiin, semua mimpimu pelan2 jadi kenyataan, sehat terus cantikuuu semangat terus gaboleh nyerah yaa,
+      solat nya jangan di tinggalin ya, kamu jangan lupa jaga diri kamu ya sayangg, jangan terlalu overthinking, kalo kamu sedih, capek cerita sama aku ya
+      sayangg aku salalu ada buat kamuu, sekali lagi selamat ulang tahun cantikuu semoga hal2 baik selalu datang buat
+      kamuu, di lancarin rejekinya, dimudahin urursanya, semoga aku bisa jadi orang yang bikin kamu senyum terus setiap hari sayangkuu.
+    </p>
+
+    <p> maap ya sayangg cuma kek gituu ga pinter long teks soalnya😭😭</p>
+    
+    <div class="heart">❤</div>
+
+    <div class="footer">
+      Dari aku yang selalu sayang kamu 💕
+    </div>
+  </div>
+
+  <script>
+    function createLove() {
+      const love = document.createElement("div");
+      love.classList.add("love");
+      love.innerHTML = "💗";
+      love.style.left = Math.random() * 100 + "vw";
+      love.style.animationDuration = Math.random() * 3 + 2 + "s";
+      document.body.appendChild(love);
+
+      setTimeout(() => {
+        love.remove();
+      }, 5000);
+    }
+
+    setInterval(createLove, 300);
+  </script>
+
+</body>
+</html>
